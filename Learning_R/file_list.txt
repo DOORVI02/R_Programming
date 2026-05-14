@@ -1,0 +1,3 @@
+structure(list(name = c("Alice", "Bob", "Charlie"), age = c(25, 
+30, 35), sex = structure(c(1L, 2L, 1L), levels = c("F", "M"), class = "factor")), class = "data.frame", row.names = c(NA, 
+-3L))
